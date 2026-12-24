@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=for-the-badge">&nbsp;
 </p>
 
-https://github.com/user-attachments/assets/3a153a48-d7a8-48ec-a05e-0f172e7a6b79
+https://github.com/user-attachments/assets/6f606768-6b3f-4114-806c-d74f8edf7f7e
 
 ## Overview
 
